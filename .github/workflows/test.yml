@@ -2,14 +2,14 @@ name: RetroVault CI
 
 on:
   push:
-    branches: [ dev, main ]
+    branches: [ dev, main, prod ]
   pull_request:
-    branches: [ dev, main ]
+    branches: [ dev, main, prod ]
   workflow_dispatch:
 
 jobs:
   test:
-    name: Test, typecheck, and build
+    name: test
     runs-on: ubuntu-latest
 
     env:
